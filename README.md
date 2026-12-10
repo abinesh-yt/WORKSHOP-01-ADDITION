@@ -1,3 +1,4 @@
+```
 ================================================================================
                         WORKSHOP 01 SUBMISSION
 ================================================================================
@@ -9,7 +10,7 @@ Slot / Activity : Slot 4V1-1 -- WORKSHOP 01 --- ADDITION OF TWO NUMBERS
 Objective       : Getting two values and displaying the result (summation value)
                   in a text box using Android Studio, with a Copy button.
 ================================================================================
-
+```
 1. LAYOUT FILE (activity_main.xml)
 --------------------------------------------------------------------------------
 <?xml version="1.0" encoding="utf-8"?>
