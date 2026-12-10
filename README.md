@@ -13,7 +13,7 @@ Objective       : Getting two values and displaying the result (summation value)
 ```
 1. LAYOUT FILE (activity_main.xml)
 --------------------------------------------------------------------------------
-<?xml version="1.0" encoding="utf-8"?>
+```<?xml version="1.0" encoding="utf-8"?>
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -258,10 +258,11 @@ Objective       : Getting two values and displaying the result (summation value)
     </androidx.core.widget.NestedScrollView>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
-
+```
 
 2. JAVA SOURCE FILE (MainActivity.java)
 --------------------------------------------------------------------------------
+```
 package com.example.workshopmuid;
 
 import android.content.ClipData;
@@ -436,7 +437,7 @@ public class MainActivity extends AppCompatActivity {
     <string name="desc_copy_result">Copy summation result to clipboard</string>
 </resources>
 
-
+```
 4. OUTPUT SCREENSHOT
 --------------------------------------------------------------------------------
 
